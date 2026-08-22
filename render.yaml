@@ -2,7 +2,7 @@ services:
   - type: web
     name: econ-investment-game
     runtime: static
-    staticPublishPath: ./static-website
+    staticPublishPath: .
     routes:
       - type: rewrite
         source: /*
