@@ -1,0 +1,12 @@
+{
+  "name": "econ-club-investment-game",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "node scripts/serve-static.mjs"
+  },
+  "type": "module"
+}
